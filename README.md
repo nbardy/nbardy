@@ -18,8 +18,8 @@ Building open-source infrastructure for multi-agent teams, agent-native 3D engin
 - **[agent-build](https://github.com/nbardy/agent-build)** `[ACTIVE]` — Local machine scheduler and resource queue for multi-agent workstations: CPU/GPU budgets, light lane, bursts, and cancellation with a reason. Single zero-dependency Python file.
 - **[cambium](https://github.com/nbardy/cambium)** `[ACTIVE]` — Copy-on-write Git worktrees (APFS, btrfs, XFS) with warm dependency seeding so parallel coding agents don't fill your disk.
 - **[agent-cli](https://github.com/nbardy/agent-cli)** `[ACTIVE]` — Unified CLI wrapper and normalized event stream across Claude Code, Codex, Gemini CLI, and OpenCode.
-- **[runviz](https://github.com/nbardy/runviz)** `[ACTIVE]` — Blazing-fast headless ML telemetry and ultra-dense Rust WebP charts built for agent-driven research (100x leaner context).
-- **[ml_xray](https://github.com/nbardy/ml_xray)** `[ACTIVE]` — Behavioral verification probes for MLX and PyTorch training pipelines.
+- **[runviz](https://github.com/nbardy/runviz)** `[ACTIVE]` — **Agent-driven AI research visualization tools.** Gives coding agents eyes on ML training runs at 100x lower context cost than logs or web dashboards — instant multi-panel charts, layer drift & spectrum diagnostics, and `<250`-token anomaly digests that catch dead layers, rank collapse, and spikes automatically.
+- **[ml_xray](https://github.com/nbardy/ml_xray)** `[ACTIVE]` — **Catch silent ML bugs before they burn a GPU run.** X-rays your real PyTorch & MLX training code to catch mask/causal leaks, dead or decay-only layers, `compile` vs eager drift, broken checkpoint resumes, and optimizer blow-ups — plus mutation gating to prove your checks actually catch real faults.
 - **[socratic-mimic](https://github.com/nbardy/socratic-mimic)** `[ACTIVE]` — Trains a goal-conditioned research director on your Claude Code / Codex / Gemini steering transcripts.
 
 ---
